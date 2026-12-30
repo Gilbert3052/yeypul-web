@@ -4,71 +4,146 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Política de privacidad — Yeypul</title>
+  <meta name="description" content="Política de privacidad de Yeypul: qué datos tratamos, para qué los usamos y cómo protegemos la información de tu negocio.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%239588e2'/%3E%3Cstop offset='100%25' stop-color='%235e4db2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Inter,Arial,sans-serif' font-weight='800' font-size='34'%3EY%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="estilo.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('yeypul-web-tema');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
-  <header>
-    <div class="marca">Y</div>
-    <a href="/">Yeypul</a>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">Y</span>
+        <span>Yeypul</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="/">Inicio</a>
+        <a href="/#modulos">Módulos</a>
+        <a href="/#seguridad">Seguridad</a>
+        <a href="/#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-icon" id="btn-tema" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+        <a class="btn btn-ghost" href="/">Volver al inicio</a>
+      </div>
+    </div>
   </header>
 
-  <main>
-    <h1>Política de privacidad</h1>
-    <p class="nota">Vigente desde el 4 de noviembre de 2026.</p>
+  <main id="contenido">
+    <section class="legal-hero">
+      <div class="wrap-narrow">
+        <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Documento legal</span>
+        <h1>Política de privacidad</h1>
+        <p class="legal-meta">Vigente desde el 4 de noviembre de 2026.</p>
+      </div>
+    </section>
 
-    <p>Esta política explica qué datos trata Yeypul, para qué los usa y con quién los comparte. Yeypul es un sistema de administración de negocios que se usa solo por invitación.</p>
+    <section class="legal-body">
+      <div class="wrap-narrow">
+        <article class="legal-card">
+          <p>Esta política explica qué datos trata Yeypul, para qué los usa y con quién los comparte. Yeypul es un sistema de administración de negocios que se usa solo por invitación.</p>
 
-    <h2>1. Datos que tratamos</h2>
-    <ul>
-      <li><strong>Datos de tu cuenta:</strong> tu nombre y tu correo electrónico. Si usas contraseña, se guarda cifrada y nadie, ni siquiera los administradores, puede verla.</li>
-      <li><strong>Datos de Google:</strong> si entras con Google, recibimos tu nombre, tu correo y tu foto de perfil pública. No pedimos acceso a tu Gmail, tus contactos, tus archivos ni ningún otro servicio de Google.</li>
-      <li><strong>Datos de los negocios:</strong> la información que cargan los usuarios al trabajar: cierres de caja, movimientos de bancos, gastos, facturas, nómina, inventario y ventas. Estos datos pertenecen al negocio que los registra.</li>
-      <li><strong>Datos técnicos:</strong> registros de inicio de sesión (fecha, hora y dirección IP), que se usan por seguridad.</li>
-    </ul>
+          <h2>1. Datos que tratamos</h2>
+          <ul>
+            <li><strong>Datos de tu cuenta:</strong> tu nombre y tu correo electrónico. Si usas contraseña, se guarda cifrada y nadie, ni siquiera los administradores, puede verla.</li>
+            <li><strong>Datos de Google:</strong> si entras con Google, recibimos tu nombre, tu correo y tu foto de perfil pública. No pedimos acceso a tu Gmail, tus contactos, tus archivos ni ningún otro servicio de Google.</li>
+            <li><strong>Datos de los negocios:</strong> la información que cargan los usuarios al trabajar: cierres de caja, movimientos de bancos, gastos, facturas, nómina, inventario y ventas. Estos datos pertenecen al negocio que los registra.</li>
+            <li><strong>Datos técnicos:</strong> registros de inicio de sesión (fecha, hora y dirección IP), que se usan por seguridad.</li>
+          </ul>
 
-    <h2>2. Para qué los usamos</h2>
-    <ul>
-      <li>Identificarte e iniciar tu sesión.</li>
-      <li>Darte acceso solo a los negocios donde te invitaron y aceptaste.</li>
-      <li>Enviarte invitaciones y códigos de verificación o de recuperación de contraseña.</li>
-      <li>Proteger el sistema contra accesos no autorizados.</li>
-    </ul>
-    <p>No usamos tus datos para publicidad, no los vendemos y no los usamos para entrenar modelos de inteligencia artificial.</p>
+          <h2>2. Para qué los usamos</h2>
+          <ul>
+            <li>Identificarte e iniciar tu sesión.</li>
+            <li>Darte acceso solo a los negocios donde te invitaron y aceptaste.</li>
+            <li>Enviarte invitaciones y códigos de verificación o de recuperación de contraseña.</li>
+            <li>Proteger el sistema contra accesos no autorizados.</li>
+          </ul>
+          <p>No usamos tus datos para publicidad, no los vendemos y no los usamos para entrenar modelos de inteligencia artificial.</p>
 
-    <h2>3. Uso de los datos de Google</h2>
-    <p>Usamos la información que recibimos de las API de Google solo para iniciar tu sesión en Yeypul. Su uso y su transferencia a cualquier otra aplicación cumplen la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos del Usuario de los Servicios de las API de Google</a>, incluidos los requisitos de uso limitado.</p>
+          <h2>3. Uso de los datos de Google</h2>
+          <p>Usamos la información que recibimos de las API de Google solo para iniciar tu sesión en Yeypul. Su uso y su transferencia a cualquier otra aplicación cumplen la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos del Usuario de los Servicios de las API de Google</a>, incluidos los requisitos de uso limitado.</p>
 
-    <h2>4. Con quién se comparten</h2>
-    <p>Solo con los proveedores que hacen funcionar el servicio, y únicamente para eso:</p>
-    <ul>
-      <li><strong>Supabase:</strong> base de datos y sistema de inicio de sesión.</li>
-      <li><strong>Resend:</strong> envío de los correos de invitación y de los códigos.</li>
-      <li><strong>Google:</strong> solo si eliges entrar con Google.</li>
-    </ul>
-    <p>Dentro de un negocio, los administradores ven el nombre y el correo de las personas con acceso a ese negocio. No compartimos datos con nadie más, salvo que una ley lo exija.</p>
+          <h2>4. Con quién se comparten</h2>
+          <p>Solo con los proveedores que hacen funcionar el servicio, y únicamente para eso:</p>
+          <ul>
+            <li><strong>Supabase:</strong> base de datos y sistema de inicio de sesión.</li>
+            <li><strong>Resend:</strong> envío de los correos de invitación y de los códigos.</li>
+            <li><strong>Google:</strong> solo si eliges entrar con Google.</li>
+          </ul>
+          <p>Dentro de un negocio, los administradores ven el nombre y el correo de las personas con acceso a ese negocio. No compartimos datos con nadie más, salvo que una ley lo exija.</p>
 
-    <h2>5. Seguridad</h2>
-    <p>Los datos viajan cifrados. El acceso a la información de cada negocio está restringido en la base de datos a sus miembros activos. Ningún sistema es infalible, pero aplicamos medidas razonables para proteger la información.</p>
+          <h2>5. Seguridad</h2>
+          <p>Los datos viajan cifrados. El acceso a la información de cada negocio está restringido en la base de datos a sus miembros activos. Ningún sistema es infalible, pero aplicamos medidas razonables para proteger la información.</p>
 
-    <h2>6. Cuánto tiempo se guardan</h2>
-    <p>Los datos de tu cuenta se guardan mientras esté activa. Puedes pedir que se elimine. Los registros contables que cargaste en un negocio pertenecen a ese negocio y pueden conservarse por obligaciones legales o contables.</p>
+          <h2>6. Cuánto tiempo se guardan</h2>
+          <p>Los datos de tu cuenta se guardan mientras esté activa. Puedes pedir que se elimine. Los registros contables que cargaste en un negocio pertenecen a ese negocio y pueden conservarse por obligaciones legales o contables.</p>
 
-    <h2>7. Tus derechos</h2>
-    <p>Puedes pedir una copia de tus datos, corregirlos o eliminar tu cuenta. Puedes cambiar tu correo y tu contraseña desde la propia aplicación. Si entraste con Google, puedes quitarle el acceso a Yeypul cuando quieras desde <a href="https://myaccount.google.com/permissions">la configuración de tu cuenta de Google</a>.</p>
+          <h2>7. Tus derechos</h2>
+          <p>Puedes pedir una copia de tus datos, corregirlos o eliminar tu cuenta. Puedes cambiar tu correo y tu contraseña desde la propia aplicación. Si entraste con Google, puedes quitarle el acceso a Yeypul cuando quieras desde <a href="https://myaccount.google.com/permissions">la configuración de tu cuenta de Google</a>.</p>
 
-    <h2>8. Menores de edad</h2>
-    <p>Yeypul es una herramienta de trabajo y no está dirigida a menores de 18 años.</p>
+          <h2>8. Menores de edad</h2>
+          <p>Yeypul es una herramienta de trabajo y no está dirigida a menores de 18 años.</p>
 
-    <h2>9. Cambios</h2>
-    <p>Si cambiamos esta política, publicaremos la nueva versión en esta página con su fecha de vigencia.</p>
+          <h2>9. Cambios</h2>
+          <p>Si cambiamos esta política, publicaremos la nueva versión en esta página con su fecha de vigencia.</p>
 
-    <h2>10. Contacto</h2>
-    <p>Para cualquier consulta o solicitud sobre tus datos, escribe a <a href="mailto:gilbertfernandez3052@gmail.com">gilbertfernandez3052@gmail.com</a>.</p>
+          <h2>10. Contacto</h2>
+          <p>Para cualquier consulta o solicitud sobre tus datos, escribe a <a href="mailto:gilbertfernandez3052@gmail.com">gilbertfernandez3052@gmail.com</a>.</p>
+        </article>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <a href="/">Inicio</a>
-    <span>© 2026 Yeypul</span>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="brand" style="font-size:0.98rem">
+        <span class="brand-mark" style="width:28px;height:28px;font-size:0.85rem;border-radius:8px" aria-hidden="true">Y</span>
+        <span>Yeypul</span>
+      </div>
+      <div class="footer-links">
+        <a href="/">Inicio</a>
+        <a href="/#modulos">Módulos</a>
+        <a href="mailto:gilbertfernandez3052@gmail.com">Contacto</a>
+      </div>
+      <span>© 2026 Yeypul</span>
+    </div>
   </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('btn-tema');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        var esClaro = document.documentElement.getAttribute('data-theme') === 'light';
+        if (esClaro) {
+          document.documentElement.removeAttribute('data-theme');
+          try { localStorage.setItem('yeypul-web-tema', 'dark'); } catch (e) {}
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+          try { localStorage.setItem('yeypul-web-tema', 'light'); } catch (e) {}
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

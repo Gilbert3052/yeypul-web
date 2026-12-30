@@ -3,45 +3,367 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yeypul — Administración de negocios</title>
-  <meta name="description" content="Yeypul es un sistema para administrar las finanzas diarias de un negocio: caja, bancos, gastos, nómina, inventario y punto de venta.">
+  <title>Yeypul — Administración moderna de negocios</title>
+  <meta name="description" content="Yeypul centraliza caja, bancos, deudas, nómina, inventario y ganancias en escritorio y móvil, con tasa BCV automática, permisos por usuario y asistente IA Yey.">
+  <meta property="og:title" content="Yeypul — Administración moderna de negocios">
+  <meta property="og:description" content="Caja diaria en Bs y $, bancos, facturas de proveedores, RRHH, nómina, inventario y ganancias en un solo lugar.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yeypul.com/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%239588e2'/%3E%3Cstop offset='100%25' stop-color='%235e4db2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Inter,Arial,sans-serif' font-weight='800' font-size='34'%3EY%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="estilo.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('yeypul-web-tema');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
-  <header>
-    <div class="marca">Y</div>
-    <a href="/">Yeypul</a>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">Y</span>
+        <span>Yeypul</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#modulos">Módulos</a>
+        <a href="#plataformas">Escritorio y Móvil</a>
+        <a href="#seguridad">Roles y Seguridad</a>
+        <a href="/privacidad.html">Privacidad</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-icon" id="btn-tema" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+        <a class="btn btn-primary" href="#contacto">Solicitar acceso</a>
+      </div>
+    </div>
   </header>
 
-  <main>
-    <h1>La administración de tu negocio, en un solo lugar</h1>
-    <p>Yeypul es una aplicación de escritorio y móvil para llevar las finanzas diarias de un negocio. Reúne en un mismo sistema lo que normalmente se lleva en cuadernos y hojas de cálculo.</p>
+  <main id="contenido">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Escritorio Windows · App Móvil · Asistente IA Yey
+          </span>
+          <h1>Control total de tu negocio, en un solo lugar.</h1>
+          <p class="hero-sub">
+            Yeypul reemplaza cuadernos y hojas de cálculo dispersas por un sistema claro y veloz para llevar caja diaria en bolívares y dólares, bancos, proveedores, nómina, inventario y ganancias reales.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#contacto">Contactar para acceso</a>
+            <a class="btn btn-ghost" href="#modulos">Explorar módulos</a>
+          </div>
+          <div class="hero-trust" aria-label="Características clave">
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Multi-empresa
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Tasa BCV automática
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Acceso solo por invitación
+            </span>
+          </div>
+        </div>
 
-    <div class="tarjeta">
-      <h2 style="margin-top:0">Qué hace</h2>
-      <ul>
-        <li>Cierres de caja diarios, en bolívares y dólares, con la tasa BCV del día.</li>
-        <li>Movimientos de bancos, conciliación y cruces entre cuentas.</li>
-        <li>Gastos, compras, facturas de proveedores y cuentas por cobrar.</li>
-        <li>Nómina, vales y préstamos del personal.</li>
-        <li>Inventario con existencias y punto de venta.</li>
-        <li>Reportes por mes y reparto de ganancias entre socios.</li>
-      </ul>
-    </div>
+        <div class="mockup-stage" aria-label="Vista previa de la interfaz de Yeypul">
+          <div class="mockup-window">
+            <div class="mockup-titlebar">
+              <div class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <span>Yeypul · Panel ejecutivo</span>
+              <span class="mockup-yey-pill">✦ Yey IA</span>
+            </div>
+            <div class="mockup-body">
+              <div class="mockup-kpis">
+                <div class="kpi-mini">
+                  <div class="kpi-mini-head"><span class="kpi-dot" style="background:var(--g-dinero)"></span>Disponible</div>
+                  <div class="kpi-val">18.420,50 $</div>
+                  <div class="kpi-meta pos">Bancos + Efectivo + Zelle</div>
+                </div>
+                <div class="kpi-mini">
+                  <div class="kpi-mini-head"><span class="kpi-dot" style="background:var(--g-caja)"></span>Ventas del mes</div>
+                  <div class="kpi-val">42.890,00 $</div>
+                  <div class="kpi-meta pos">+11,4 % vs mes anterior</div>
+                </div>
+                <div class="kpi-mini">
+                  <div class="kpi-mini-head"><span class="kpi-dot" style="background:var(--g-cuentas)"></span>Por cobrar</div>
+                  <div class="kpi-val">3.150,00 $</div>
+                  <div class="kpi-meta">14 clientes activos</div>
+                </div>
+                <div class="kpi-mini">
+                  <div class="kpi-mini-head"><span class="kpi-dot" style="background:var(--g-resultados)"></span>Por pagar</div>
+                  <div class="kpi-val">4.610,00 $</div>
+                  <div class="kpi-meta">6 facturas vigentes</div>
+                </div>
+              </div>
 
-    <h2>Acceso solo por invitación</h2>
-    <p>Yeypul no tiene registro abierto. Para usarla, el administrador de un negocio debe invitarte con tu correo. Puedes entrar con correo y contraseña o con tu cuenta de Google. Cada persona solo ve los negocios a los que la invitaron y aceptó.</p>
+              <div class="mockup-chart-card">
+                <div class="mockup-chart-head">
+                  <strong>Ventas diarias (tasa BCV)</strong>
+                  <span>Últimos 7 días</span>
+                </div>
+                <div class="bars" aria-hidden="true">
+                  <div class="bar-col"><div class="bar" style="height:48%"></div><span class="bar-lbl">Lun</span></div>
+                  <div class="bar-col"><div class="bar" style="height:64%"></div><span class="bar-lbl">Mar</span></div>
+                  <div class="bar-col"><div class="bar" style="height:56%"></div><span class="bar-lbl">Mié</span></div>
+                  <div class="bar-col"><div class="bar" style="height:78%"></div><span class="bar-lbl">Jue</span></div>
+                  <div class="bar-col"><div class="bar hi" style="height:95%"></div><span class="bar-lbl">Vie</span></div>
+                  <div class="bar-col"><div class="bar hi" style="height:88%"></div><span class="bar-lbl">Sáb</span></div>
+                  <div class="bar-col"><div class="bar" style="height:60%"></div><span class="bar-lbl">Dom</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
 
-    <h2>Tus datos</h2>
-    <p>Usamos tu nombre y tu correo únicamente para identificarte y darte acceso a tus negocios. No mostramos publicidad ni vendemos información. Los detalles están en la <a href="/privacidad.html">política de privacidad</a>.</p>
+          <div class="mockup-yey-toast">
+            <span class="yey-badge" aria-hidden="true">✦</span>
+            <div>
+              <strong>Yey · Solo lectura</strong><br>
+              Tu cuadre de caja de hoy cerró al 100 % y 3 productos están por debajo del stock mínimo.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <h2>Contacto</h2>
-    <p>Escríbenos a <a href="mailto:gilbertfernandez3052@gmail.com">gilbertfernandez3052@gmail.com</a>.</p>
+    <!-- Módulos -->
+    <section class="section" id="modulos">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">Módulos integrados</div>
+          <h2>Todo lo que tu operación diaria necesita, conectado entre sí</h2>
+          <p>Cada módulo comparte saldos, tasas y comprobantes en tiempo real. Cero doble carga y cero discrepancias al cierre de mes.</p>
+        </div>
+
+        <div class="bento">
+          <article class="card" style="--c: var(--g-caja)">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 10h20M7 15h2m4 0h4"/></svg>
+            </div>
+            <h3>Cuadre de caja y puntos</h3>
+            <p>Cierres diarios guiados en bolívares y dólares con tasa BCV, contador de billetes, fórmulas rápidas, Cashea y conciliación automática de lotes de punto.</p>
+            <ul class="tag-list">
+              <li>Bs y USD</li>
+              <li>Cashea</li>
+              <li>Conciliación POS</li>
+            </ul>
+          </article>
+
+          <article class="card" style="--c: var(--g-dinero)">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h18M5 6l7-3 7 3M4 10v8m5-8v8m6-8v8m5-8v8M2 18h20"/></svg>
+            </div>
+            <h3>Bancos, efectivo y disponibilidad</h3>
+            <p>Importación de extractos (BDV, Provincial y Banesco), fondos en efectivo, Zelle y Binance, cruces entre cuentas y disponibilidad consolidada al día.</p>
+            <ul class="tag-list">
+              <li>Importar PDF/Excel</li>
+              <li>Cruces</li>
+              <li>Préstamos</li>
+            </ul>
+          </article>
+
+          <article class="card" style="--c: var(--g-cuentas)">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+            </div>
+            <h3>Deuda y cuentas por cobrar</h3>
+            <p>Control de facturas de proveedores con vencimientos, retenciones, notas de crédito, saldos a favor FIFO y recordatorios de cobro listos para WhatsApp.</p>
+            <ul class="tag-list">
+              <li>Créditos FIFO</li>
+              <li>Abonos</li>
+              <li>Recordatorios</li>
+            </ul>
+          </article>
+
+          <article class="card" style="--c: var(--g-personal)">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Recursos Humanos y Nómina</h3>
+            <p>Expedientes completos, asistencia y permisos, historial salarial, constancias de trabajo en PDF, control de vales y planillas de nómina con recibos listos para imprimir.</p>
+            <ul class="tag-list">
+              <li>Expedientes</li>
+              <li>Asistencia</li>
+              <li>Recibos PDF</li>
+            </ul>
+          </article>
+
+          <article class="card" style="--c: var(--g-inventario)">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+            <h3>Inventario y Almacén</h3>
+            <p>Catálogo con presentaciones y códigos de barra, Kardex inmutable con comprobantes correlativos (ENT, SAL, MER, AJU), toma física y listas por comprar.</p>
+            <ul class="tag-list">
+              <li>Kardex inmutable</li>
+              <li>Toma física</li>
+              <li>Etiquetas</li>
+            </ul>
+          </article>
+
+          <article class="card" style="--c: var(--g-resultados)">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            </div>
+            <h3>Ganancias, Socios y Yey IA</h3>
+            <p>Estado de resultados mensual real, reparto de utilidades y retiros entre socios, más el asistente inteligente Yey en modo estrictamente solo lectura.</p>
+            <ul class="tag-list">
+              <li>Utilidad real</li>
+              <li>Socios</li>
+              <li>Yey IA</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plataformas -->
+    <section class="section" id="plataformas">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">Siempre sincronizado</div>
+          <h2>Diseñado para el ritmo real de tu oficina y tu tienda</h2>
+          <p>Trabaja desde la aplicación de escritorio en Windows o revisa y opera desde el teléfono con sincronización directa en la nube.</p>
+        </div>
+
+        <div class="split-grid">
+          <div class="feature-box">
+            <span class="pill-small">Escritorio Windows</span>
+            <h3>Potencia y rapidez diaria</h3>
+            <p>Actualizaciones automáticas, borradores locales sin internet (<kbd>Ctrl+S</kbd>), exportación a Excel y PDF listos para imprimir, y navegación rápida por teclado.</p>
+          </div>
+          <div class="feature-box">
+            <span class="pill-small">App Móvil</span>
+            <h3>Dueños, RRHH y Almacén</h3>
+            <p>Resumen ejecutivo para dueños, control de asistencia y personal para RRHH, y gestión de inventario con escáner de código de barras integrado en cámara.</p>
+          </div>
+          <div class="feature-box">
+            <span class="pill-small">Asistente IA Yey</span>
+            <h3>Respuestas con tus datos reales</h3>
+            <p>Consulta saldos, ventas, stock bajo o diagnostica un cuadre de caja en segundos. Yey respeta tu rol y tus permisos exactos y nunca modifica ningún registro.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roles y Seguridad -->
+    <section class="section" id="seguridad">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">Roles y privacidad</div>
+          <h2>Cada persona ve únicamente lo que le corresponde</h2>
+          <p>Seguridad aplicada directamente en la base de datos por negocio, rol y permisos granulares por usuario.</p>
+        </div>
+
+        <div class="roles-grid">
+          <div class="role-card">
+            <div class="role-name"><span class="kpi-dot" style="background:var(--accent)"></span>Administrador</div>
+            <p>Visibilidad completa del negocio, ganancias, socios, configuración de menú y gestión de usuarios e invitaciones.</p>
+          </div>
+          <div class="role-card">
+            <div class="role-name"><span class="kpi-dot" style="background:var(--g-dinero)"></span>Empleado</div>
+            <p>Operación diaria de caja, bancos, deudas, cobros y gastos, sin acceso a ganancias, sueldos ni reparto de socios.</p>
+          </div>
+          <div class="role-card">
+            <div class="role-name"><span class="kpi-dot" style="background:var(--g-personal)"></span>Recursos Humanos</div>
+            <p>Expedientes y asistencia como base fija, con interruptores individuales para sueldos, nómina y vales en solo lectura.</p>
+          </div>
+          <div class="role-card">
+            <div class="role-name"><span class="kpi-dot" style="background:var(--g-inventario)"></span>Almacenista</div>
+            <p>Desde modo solo consulta de existencias hasta operación completa de productos, movimientos, costos y listas de compra.</p>
+          </div>
+        </div>
+
+        <div class="security-banner">
+          <div>
+            <h3>Acceso exclusivo por invitación</h3>
+            <p>Yeypul no tiene registro abierto al público. Para ingresar, el administrador de un negocio debe enviarte una invitación a tu correo verificado. Puedes acceder con tu cuenta de Google o con correo y contraseña, y solo verás las compañías que aceptes.</p>
+          </div>
+          <ul class="security-checks">
+            <li>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Cifrado en tránsito y aislamiento por negocio (RLS)
+            </li>
+            <li>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Sin publicidad ni venta de datos
+            </li>
+            <li>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Cumplimiento transparente en <a href="/privacidad.html">Política de privacidad</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section" id="contacto">
+      <div class="wrap">
+        <div class="cta-box">
+          <h2>¿Quieres usar Yeypul en tu negocio?</h2>
+          <p>Escríbenos para solicitar una demostración o activar tu compañía. Te respondemos directamente por correo.</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="mailto:gilbertfernandez3052@gmail.com?subject=Consulta%20sobre%20Yeypul">Escribir a gilbertfernandez3052@gmail.com</a>
+            <a class="btn btn-ghost" href="/privacidad.html">Leer política de privacidad</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <a href="/privacidad.html">Política de privacidad</a>
-    <span>© 2026 Yeypul</span>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="brand" style="font-size:0.98rem">
+        <span class="brand-mark" style="width:28px;height:28px;font-size:0.85rem;border-radius:8px" aria-hidden="true">Y</span>
+        <span>Yeypul</span>
+      </div>
+      <div class="footer-links">
+        <a href="#modulos">Módulos</a>
+        <a href="#plataformas">Plataformas</a>
+        <a href="#seguridad">Seguridad</a>
+        <a href="/privacidad.html">Política de privacidad</a>
+        <a href="mailto:gilbertfernandez3052@gmail.com">Contacto</a>
+      </div>
+      <span>© 2026 Yeypul</span>
+    </div>
   </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('btn-tema');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        var esClaro = document.documentElement.getAttribute('data-theme') === 'light';
+        if (esClaro) {
+          document.documentElement.removeAttribute('data-theme');
+          try { localStorage.setItem('yeypul-web-tema', 'dark'); } catch (e) {}
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+          try { localStorage.setItem('yeypul-web-tema', 'light'); } catch (e) {}
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
