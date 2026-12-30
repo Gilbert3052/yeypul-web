@@ -788,6 +788,20 @@ a:hover { text-decoration: underline; }
   -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.7) 75%, transparent 100%);
 }
 
+/* Halo suave detrás de la columna de texto para garantizar legibilidad total */
+.hero-bg-layer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    56% 72% at 24% 48%,
+    var(--bg) 0%,
+    color-mix(in srgb, var(--bg) 82%, transparent) 52%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
 .hero-bg-canvas {
   width: 100%;
   height: 100%;

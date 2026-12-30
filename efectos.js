@@ -210,17 +210,17 @@
       color: new THREE.Color(coloresTema().primario),
       wireframe: true,
       transparent: true,
-      opacity: esClaro() ? 0.16 : 0.20
+      opacity: esClaro() ? 0.10 : 0.12
     });
     const mesh = new THREE.Mesh(geo, wireMat);
-    mesh.position.set(0, -1.1, 0);
+    mesh.position.set(1.2, -1.65, -0.6);
     scene.add(mesh);
 
     const ptsMat = new THREE.PointsMaterial({
       color: new THREE.Color(coloresTema().secundario),
-      size: 0.065,
+      size: 0.055,
       transparent: true,
-      opacity: esClaro() ? 0.35 : 0.48
+      opacity: esClaro() ? 0.22 : 0.28
     });
     const puntos = new THREE.Points(geo, ptsMat);
     puntos.position.copy(mesh.position);
@@ -229,9 +229,9 @@
     const actualizarColores = () => {
       const pal = coloresTema();
       wireMat.color.set(pal.primario);
-      wireMat.opacity = esClaro() ? 0.16 : 0.20;
+      wireMat.opacity = esClaro() ? 0.10 : 0.12;
       ptsMat.color.set(pal.secundario);
-      ptsMat.opacity = esClaro() ? 0.35 : 0.48;
+      ptsMat.opacity = esClaro() ? 0.22 : 0.28;
     };
 
     const obsTema = new MutationObserver(actualizarColores);
